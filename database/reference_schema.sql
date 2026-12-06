@@ -1,0 +1,2 @@
+-- Esquema v0.2 generado por Alembic desde app/models.py.
+-- Ejecutar alembic upgrade head únicamente en una base NUEVA.
